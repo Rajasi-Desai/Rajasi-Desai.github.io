@@ -153,6 +153,24 @@ $(document).ready(function () {
   // Enable the theme toggle
   $('#theme-toggle').on('click', toggleTheme);
 
+  // Enable the sidebar toggle on pages that have a sidebar
+  const sidebarToggle = $("#sidebar-toggle");
+  if (sidebarToggle.length) {
+    const main = $("#main");
+    const sidebarLabel = sidebarToggle.find(".sidebar-toggle__label");
+    const setSidebarCollapsed = function (collapsed) {
+      main.toggleClass("sidebar-collapsed", collapsed);
+      sidebarToggle.attr("aria-expanded", !collapsed);
+      sidebarLabel.text(collapsed ? "Show sidebar" : "Hide sidebar");
+      localStorage.setItem("sidebar-collapsed", collapsed);
+    };
+
+    setSidebarCollapsed(localStorage.getItem("sidebar-collapsed") === "true");
+    sidebarToggle.removeAttr("hidden").on("click", function () {
+      setSidebarCollapsed(!main.hasClass("sidebar-collapsed"));
+    });
+  }
+
   // Enable the sticky footer
   var bumpIt = function () {
     $("body").css("padding-bottom", "0");

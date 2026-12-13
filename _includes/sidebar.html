@@ -1,7 +1,10 @@
 {% include base_path %}
 
 {% if page.author_profile or layout.author_profile or page.sidebar %}
-  <div class="sidebar sticky">
+  <button id="sidebar-toggle" class="btn btn--inverse sidebar-toggle" type="button" aria-controls="primary-sidebar" aria-expanded="true" hidden>
+    <span class="sidebar-toggle__label">Hide sidebar</span>
+  </button>
+  <div id="primary-sidebar" class="sidebar sticky">
   {% if page.author_profile or layout.author_profile %}{% include author-profile.html %}{% endif %}
   {% if page.sidebar %}
     {% for s in page.sidebar %}

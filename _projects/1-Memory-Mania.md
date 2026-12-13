@@ -7,6 +7,8 @@ collection: projects
 
 A browser-based memory card game built with React. Flip cards to find matching pairs, keep track of your moves, and match every pair to win.
 
+<!-- TODO make the link easier to find the deployment
+call it demo not deployment  -->
 You can find the deployment of this code <a href="https://rajasi-desai.github.io/Memory-Mania-game/" target="_blank">here</a>
 
 ## Features

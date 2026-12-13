@@ -60,6 +60,23 @@
   }
 }
 
+.sidebar-toggle {
+  position: fixed;
+  top: 5em;
+  left: 1em;
+  z-index: 15;
+  margin: 0;
+  padding: 0.4em 0.65em;
+}
+
+.sidebar-toggle[hidden] {
+  display: none;
+}
+
+#main.sidebar-collapsed .sidebar {
+  display: none;
+}
+
 .sidebar__right {
   margin-bottom: 1em;
 
