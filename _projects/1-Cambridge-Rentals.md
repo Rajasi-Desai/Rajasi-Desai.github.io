@@ -9,6 +9,8 @@ collection: projects
 
 Cambridge Rentals is a React property-rental listing page. It displays a collection of homes, flats, and cottages with photos, property details, monthly rent, and availability information. The project was built as a React learning exercise.
 
+<!-- TODO make the link easier to find the deployment
+call it demo not deployment  -->
 You can find the deployment of this code <a href="https://rajasi-desai.github.io/Cambridge-Rentals" target="_blank">here</a>
 
 ## Features

@@ -6,6 +6,8 @@ redirect_from:
   - /about.html
 ---
 
+<!-- TODO add pictures and less words -->
+
 I have always been interested in understanding how people think, how systems work, and how the two can intersect through technology. My background in Computer Science, combined with my interest in human behavior, has shaped the way I approach software engineering. I enjoy breaking down complex problems, understanding the systems behind them, and building solutions that are practical, intuitive, and useful to the people who interact with them. I believe in taking a human-first approach to building software applications and tools.
 
 In university, I earned dual Bachelor’s degrees in Computer Science and Psychology, along with a minor in Mathematics. This combination gave me both a technical foundation and a perspective on how people interact with systems, make decisions, and use technology. I have carried this perspective into my professional work, where I have been involved throughout the software development lifecycle—from understanding requirements and researching potential solutions to designing, coding, testing, deploying, and maintaining applications.

@@ -9,6 +9,8 @@ collection: projects
 
 A simple todo task manager built with React 19. Add tasks with numeric priorities, keep track of completion, and organize your list. Tasks are saved in your browser so they remain available when you return.
 
+<!-- TODO make the link easier to find the deployment
+call it demo not deployment  -->
 You can find the deployment of this code <a href="https://rajasi-desai.github.io/Todo-App" target="_blank">here</a>
 
 ## Features

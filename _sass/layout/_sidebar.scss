@@ -22,6 +22,7 @@
     overflow-y: auto;               // Add scrollbar if the sidebar is too long
     position: fixed;
     padding-top: $masthead-height;
+    padding-right: 1.75rem;
   }
 
   @include breakpoint($large) {
@@ -37,7 +38,7 @@
 
   @include breakpoint($x-large) {
     max-width: $sidebar-link-max-width;
-    padding-right: 0;
+    padding-right: 1.75rem;
   }
 
   h2, h3, h4, h5, h6 {
@@ -57,6 +58,67 @@
 
   img {
     width: 100%;
+  }
+}
+
+.sidebar-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75em;
+  padding: 0.4em 0.65em;
+  color: var(--global-text-color);
+  background: var(--global-bg-color);
+  border: 1px solid var(--global-border-color);
+  border-radius: $border-radius;
+  cursor: pointer;
+}
+
+.sidebar-toggle[hidden] {
+  display: none;
+}
+
+#main.sidebar-collapsed .sidebar__content {
+  display: none;
+}
+
+@media screen and (min-width: $sidebar-screen-min-width) {
+  .sidebar__content {
+    height: calc(100vh - #{$masthead-height});
+    overflow-y: auto;
+  }
+
+  .sidebar {
+    overflow: visible;
+  }
+
+  .sidebar-toggle {
+    position: absolute;
+    top: $masthead-height;
+    right: 0;
+    bottom: 0;
+    width: 1.75rem;
+    margin: 0;
+    padding: 0;
+    border-left: 0;
+    border-top: 0;
+    border-bottom: 0;
+    border-radius: 0;
+  }
+
+  .sidebar-toggle__label {
+    display: none;
+  }
+
+  .sidebar-toggle:hover {
+    background: var(--global-border-color);
+  }
+
+  #main.sidebar-collapsed .sidebar {
+    left: 0;
+    width: 1.75rem;
+    max-width: 1.75rem;
+    padding-right: 0;
   }
 }
 
