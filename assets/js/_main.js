@@ -157,11 +157,15 @@ $(document).ready(function () {
   const sidebarToggle = $("#sidebar-toggle");
   if (sidebarToggle.length) {
     const main = $("#main");
+    const sidebarIcon = sidebarToggle.find("i");
     const sidebarLabel = sidebarToggle.find(".sidebar-toggle__label");
     const setSidebarCollapsed = function (collapsed) {
       main.toggleClass("sidebar-collapsed", collapsed);
       sidebarToggle.attr("aria-expanded", !collapsed);
+      sidebarToggle.attr("aria-label", collapsed ? "Show sidebar" : "Hide sidebar");
+      sidebarToggle.attr("title", collapsed ? "Show sidebar" : "Hide sidebar");
       sidebarLabel.text(collapsed ? "Show sidebar" : "Hide sidebar");
+      sidebarIcon.toggleClass("fa-chevron-left", !collapsed).toggleClass("fa-chevron-right", collapsed);
       localStorage.setItem("sidebar-collapsed", collapsed);
     };
 
