@@ -6,8 +6,8 @@
   @include container;
   @include clearfix;
   margin-top: 2em;
-  padding-left: 1em;
-  padding-right: 1em;
+  padding-left: 0.5em;
+  padding-right: 0.5em;
   animation: intro 0.3s both;
   animation-delay: 0.35s;
 
@@ -17,10 +17,15 @@
 }
 
 .page {
+  padding-left: 1rem;
+  padding-right: 1rem;
+
   @include breakpoint($large) {
     @include span(10 of 12 last);
-    @include prefix(0.5 of 12);
-    @include suffix(2 of 12);
+    @include prefix(0 of 12);
+    @include suffix(0 of 12);
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
   }
 
   .page__inner-wrap {
@@ -31,6 +36,34 @@
     .page__share {
       @include full();
     }
+  }
+}
+
+#main.sidebar-collapsed .page {
+  @include breakpoint($large) {
+    @include span(12 of 12 last);
+    @include prefix(0 of 12);
+    @include suffix(0 of 12);
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+  }
+}
+
+#main.sidebar-collapsed .page__related {
+  @include breakpoint($large) {
+    @include pre(0 of 12);
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+  }
+}
+
+@media screen and (min-width: $sidebar-screen-min-width) {
+  #main.sidebar-collapsed .page {
+    padding-left: 1.875rem;
+  }
+
+  #main.sidebar-collapsed .page__related {
+    padding-left: 1.875rem;
   }
 }
 

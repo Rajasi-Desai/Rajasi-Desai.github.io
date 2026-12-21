@@ -1,7 +1,12 @@
 {% include base_path %}
 
 {% if page.author_profile or layout.author_profile or page.sidebar %}
-  <div class="sidebar sticky">
+  <div id="primary-sidebar" class="sidebar sticky">
+  <button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-controls="primary-sidebar-content" aria-expanded="true" aria-label="Hide sidebar" title="Hide sidebar" hidden>
+    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i> &nbsp;
+    <span class="sidebar-toggle__label">Hide sidebar</span>
+  </button>
+  <div id="primary-sidebar-content" class="sidebar__content">
   {% if page.author_profile or layout.author_profile %}{% include author-profile.html %}{% endif %}
   {% if page.sidebar %}
     {% for s in page.sidebar %}
@@ -21,5 +26,6 @@
       {% include nav_list nav=page.sidebar.nav %}
     {% endif %}
   {% endif %}
+  </div>
   </div>
 {% endif %}

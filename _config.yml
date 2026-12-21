@@ -26,13 +26,14 @@ author:
   # Biographic information
   avatar: "profile-bitmoji.jpeg"
   name: "Rajasi Desai"
-  pronouns: she/they
+  # pronouns: she/they
   bio: "I'm a Software Engineer who loves understanding how humans think, learn, and function — picking apart the brain to understand what makes us human, and then translating those insights into software that can help people."
   #location         : "Earth"
   #employer         : "Red Brick University"
   education: "University of Massachusetts Amherst"
-  uri: # URL
+  uri: "https://rajasi-desai.github.io/"
   email: "rajasi.desai18@gmail.com"
+  resume: "https://drive.google.com/file/d/1YbeLjPbiKJdK98ENu2LIOdCO6GJDX1WL/view?usp=sharing"
 
   # Academic websites
   #academia         : # URL
